@@ -463,7 +463,7 @@ footer {
 }
 
 .partners h2 {
-    color: #48283B;
+    color: #fe16a1;
     margin-bottom: 15px;
 }
 
@@ -679,13 +679,15 @@ footer {
     line-height: 1.8;
 }
 
+
 .programmes-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    max-width: 1100px;
-    margin: 0 auto;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    max-width: 1200px;
+    margin: 40px auto 0;
 }
+
 
 .programme-card {
     background: #FFFFFF;
@@ -705,13 +707,19 @@ footer {
     line-height: 1.8;
 }
 
-@media (max-width: 768px) {
+
+@media (max-width: 900px) {
+    .programmes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
     .programmes-grid {
         grid-template-columns: 1fr;
     }
-        #programmes {
-        padding: 40px 15px;
-    }
+}
+
 
     .section-heading h2 {
         font-size: 26px;
@@ -913,4 +921,124 @@ footer {
     .nav-links.active {
         display: flex;
     }
+}
+.impact-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 45px auto 0;
+}
+
+.impact-photo img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+/* U-SCREEN MEDCARE CENTRES */
+
+.centres-section {
+    padding: 70px 20px;
+    background: #FFFFFF;
+}
+
+.centres-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 40px auto 0;
+}
+
+.centre-card {
+    background: #FFF0F5;
+    padding: 35px;
+    border-radius: 14px;
+    border-top: 5px solid #FF1493;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+}
+
+.centre-card h3 {
+    color: #000000;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.centre-location {
+    color: #FF1493;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.centre-card h4 {
+    color: #000000;
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+.centre-card ul {
+    padding-left: 20px;
+}
+
+.centre-card li {
+    color: #333333;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .centres-container {
+        grid-template-columns: 1fr;
+    }
+
+    .centre-card {
+        padding: 25px;
+    }
+}
+
+.centre-map {
+    margin-top: 25px;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 2px solid #FFC0CB;
+}
+
+.centre-map iframe {
+    display: block;
+    width: 100%;
+    height: 250px;
+}
+
+/* CENTRE FACILITY PHOTOGRAPHS */
+
+.centre-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 22px;
+}
+
+/* GET DIRECTIONS BUTTON */
+
+.directions-btn {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 22px;
+    background: #FF1493;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.directions-btn:hover {
+    background: #000000;
+    color: #FFFFFF;
 }
