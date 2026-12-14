@@ -1,7 +1,7 @@
 /* flexbox properties */
-.container{
+/* .container{
     background-color: teal;
-}
+} */
 .child{
     background-color: palevioletred;
     display: flex;
@@ -12,4 +12,14 @@
 .berna{
     background-color: teal;
     border-color: rgb(9, 52, 52);
+}
+/* blue container */
+.blue-container{
+    border: 3px rgb(16, 16, 43) solid;
+    display: flex;
+    flex-direction: row;
+}
+.flex-items{
+    border: 2px plum solid;
+    margin: 3px;
 }
