@@ -42,7 +42,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 18px 8%;
+    padding: 18px 4%;
 }
 
 .logo {
@@ -62,16 +62,27 @@ header {
     list-style: none;
 }
 
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    list-style: none;
+}
+
 .nav-links a {
     text-decoration: none;
     color: var(--dark);
     font-weight: 600;
+    font-size: 15px;
+    white-space: nowrap;
     transition: 0.3s;
 }
 
 .nav-links a:hover {
     color: var(--accent);
 }
+
 
 .menu-toggle {
     display: none;
@@ -1046,4 +1057,233 @@ footer {
 .directions-btn:hover {
     background: #000000;
     color: #FFFFFF;
+}
+
+/* OUR IMPACT STORIES */
+
+.impact-stories {
+    padding: 80px 20px;
+    background: #FFF0F5;
+}
+
+.stories-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1200px;
+    margin: 45px auto 0;
+}
+
+.story-card {
+    background: #FFFFFF;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.story-card:hover {
+    transform: translateY(-6px);
+}
+
+.story-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.story-content {
+    padding: 25px;
+}
+
+.story-category {
+    color: #FF1493;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.story-content h3 {
+    color: #000000;
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.story-content p {
+    color: #333333;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.story-content h4 {
+    color: #000000;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.story-content span:last-child {
+    color: #777777;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .stories-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .stories-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* PARTNER WITH US SECTION */
+
+.partner-section {
+    padding: 90px 20px;
+    background: #000000;
+    text-align: center;
+}
+
+.partner-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.partner-label {
+    color: #FF69B4;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.partner-content h2 {
+    color: #FFFFFF;
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.partner-content p {
+    color: #F0F0F0;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.partner-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: #FF1493;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.partner-btn:hover {
+    background: #FFFFFF;
+    color: #000000;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .partner-content h2 {
+        font-size: 28px;
+    }
+
+    .partner-content p {
+        font-size: 15px;
+    }
+}
+
+/* REPORTS AND PUBLICATIONS */
+
+.resources-section {
+    padding: 80px 20px;
+    background: #FFFFFF;
+}
+
+.resources-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1100px;
+    margin: 45px auto 0;
+}
+
+.resource-card {
+    background: #FFF0F5;
+    padding: 35px 25px;
+    border-radius: 14px;
+    text-align: center;
+    border-bottom: 4px solid #FF1493;
+    transition: 0.3s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.resource-icon {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.resource-card h3 {
+    color: #000000;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.resource-card p {
+    color: #333333;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.resource-card span {
+    display: inline-block;
+    color: #FF1493;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .resources-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .resources-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* NAVIGATION PARTNERSHIP BUTTON */
+
+.nav-cta a {
+    background: #FF1493;
+    color: #FFFFFF !important;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.nav-cta a:hover {
+    background: #000000;
+    color: #FFFFFF !important;
 }
